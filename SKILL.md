@@ -1,11 +1,9 @@
 ---
 name: willpower-development
-description: A skill for developing will as the master key to all achievement - distinguishing
-  will from wish, building through progressive accomplishment, and connecting human
-  effort to cosmic power.
+description: A skill for developing will as the master key to all achievement - distinguishing will from wish, building through progressive accomplishment, and connecting human effort to cosmic power.
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
 - willpower-development
