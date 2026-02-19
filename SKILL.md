@@ -3,8 +3,9 @@ name: willpower-development
 description: A skill for developing will as the master key to all achievement - distinguishing will from wish, building through progressive accomplishment, and connecting human effort to cosmic power.
 license: MIT
 metadata:
-  version: 1.0.1
   author: sethmblack
+  version: 1.0.5318
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - willpower-development
 - writing
